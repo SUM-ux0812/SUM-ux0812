@@ -28,5 +28,5 @@ Hi, I'm a 3rd year Computer Engineering student.
 <a href="https://opencv.org/" target="_blank"><img src="https://img.shields.io/badge/OpenCV-8A9A86?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" /></a>
 <a href="https://jupyter.org/" target="_blank"><img src="https://img.shields.io/badge/Jupyter-F4C2C2?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" /></a>
 <a href="https://www.linux.org/" target="_blank"><img src="https://img.shields.io/badge/Linux-8A9A86?style=flat-square&logo=linux&logoColor=white" alt="Linux" /></a>
-
+<a href="https://www.java.com/" target="_blank"><img src="https://img.shields.io/badge/Java-F4C2C2?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /></a>
 </div>
